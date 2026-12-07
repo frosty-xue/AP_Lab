@@ -1,0 +1,2 @@
+# Optional advanced solver. All other functions run on Python standard library.
+ortools>=9.12,<10

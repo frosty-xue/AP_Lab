@@ -1,0 +1,923 @@
+{
+  "metadata": {
+    "date": "2026-12-07T02:46:43.295289+00:00",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "seed": 42,
+    "solver_time_limit_seconds": 0.5,
+    "density_budget": 120,
+    "note": "真实单次运行。DEPENDENCY_MISSING 表示未安装求解器，未测量；时间随环境变化。"
+  },
+  "solvers": [
+    {
+      "n": 10,
+      "k": 3,
+      "algorithm": "Brute Force",
+      "objective": 5,
+      "density": 0.5,
+      "upper_bound": 5,
+      "status": "OPTIMAL",
+      "seconds": 0.00026929299974653986,
+      "gap": 0.0,
+      "nodes": 1024
+    },
+    {
+      "n": 10,
+      "k": 3,
+      "algorithm": "Backtracking",
+      "objective": 5,
+      "density": 0.5,
+      "upper_bound": 5,
+      "status": "OPTIMAL",
+      "seconds": 0.00012775100003636908,
+      "gap": 0.0,
+      "nodes": 223
+    },
+    {
+      "n": 10,
+      "k": 3,
+      "algorithm": "Greedy",
+      "objective": 5,
+      "density": 0.5,
+      "upper_bound": 10,
+      "status": "FEASIBLE",
+      "seconds": 0.00016893300016818102,
+      "gap": 0.5,
+      "nodes": null
+    },
+    {
+      "n": 10,
+      "k": 3,
+      "algorithm": "CP-SAT",
+      "status": "DEPENDENCY_MISSING"
+    },
+    {
+      "n": 10,
+      "k": 4,
+      "algorithm": "Brute Force",
+      "objective": 8,
+      "density": 0.8,
+      "upper_bound": 8,
+      "status": "OPTIMAL",
+      "seconds": 0.00017152700002043275,
+      "gap": 0.0,
+      "nodes": 1024
+    },
+    {
+      "n": 10,
+      "k": 4,
+      "algorithm": "Backtracking",
+      "objective": 8,
+      "density": 0.8,
+      "upper_bound": 8,
+      "status": "OPTIMAL",
+      "seconds": 3.565399993021856e-05,
+      "gap": 0.0,
+      "nodes": 40
+    },
+    {
+      "n": 10,
+      "k": 4,
+      "algorithm": "Greedy",
+      "objective": 8,
+      "density": 0.8,
+      "upper_bound": 10,
+      "status": "FEASIBLE",
+      "seconds": 0.00014357500003825407,
+      "gap": 0.2,
+      "nodes": null
+    },
+    {
+      "n": 10,
+      "k": 4,
+      "algorithm": "CP-SAT",
+      "status": "DEPENDENCY_MISSING"
+    },
+    {
+      "n": 10,
+      "k": 5,
+      "algorithm": "Brute Force",
+      "objective": 8,
+      "density": 0.8,
+      "upper_bound": 8,
+      "status": "OPTIMAL",
+      "seconds": 0.00013068599992038799,
+      "gap": 0.0,
+      "nodes": 1024
+    },
+    {
+      "n": 10,
+      "k": 5,
+      "algorithm": "Backtracking",
+      "objective": 8,
+      "density": 0.8,
+      "upper_bound": 8,
+      "status": "OPTIMAL",
+      "seconds": 3.593400015233783e-05,
+      "gap": 0.0,
+      "nodes": 55
+    },
+    {
+      "n": 10,
+      "k": 5,
+      "algorithm": "Greedy",
+      "objective": 8,
+      "density": 0.8,
+      "upper_bound": 10,
+      "status": "FEASIBLE",
+      "seconds": 0.00013302999968800577,
+      "gap": 0.2,
+      "nodes": null
+    },
+    {
+      "n": 10,
+      "k": 5,
+      "algorithm": "CP-SAT",
+      "status": "DEPENDENCY_MISSING"
+    },
+    {
+      "n": 15,
+      "k": 3,
+      "algorithm": "Brute Force",
+      "objective": 8,
+      "density": 0.5333333333333333,
+      "upper_bound": 8,
+      "status": "OPTIMAL",
+      "seconds": 0.006593209000129718,
+      "gap": 0.0,
+      "nodes": 32768
+    },
+    {
+      "n": 15,
+      "k": 3,
+      "algorithm": "Backtracking",
+      "objective": 8,
+      "density": 0.5333333333333333,
+      "upper_bound": 8,
+      "status": "OPTIMAL",
+      "seconds": 0.0005933589995947841,
+      "gap": 0.0,
+      "nodes": 897
+    },
+    {
+      "n": 15,
+      "k": 3,
+      "algorithm": "Greedy",
+      "objective": 8,
+      "density": 0.5333333333333333,
+      "upper_bound": 15,
+      "status": "FEASIBLE",
+      "seconds": 0.0002602499998829444,
+      "gap": 0.4666666666666667,
+      "nodes": null
+    },
+    {
+      "n": 15,
+      "k": 3,
+      "algorithm": "CP-SAT",
+      "status": "DEPENDENCY_MISSING"
+    },
+    {
+      "n": 15,
+      "k": 4,
+      "algorithm": "Brute Force",
+      "objective": 10,
+      "density": 0.6666666666666666,
+      "upper_bound": 10,
+      "status": "OPTIMAL",
+      "seconds": 0.005075864999980695,
+      "gap": 0.0,
+      "nodes": 32768
+    },
+    {
+      "n": 15,
+      "k": 4,
+      "algorithm": "Backtracking",
+      "objective": 10,
+      "density": 0.6666666666666666,
+      "upper_bound": 10,
+      "status": "OPTIMAL",
+      "seconds": 0.0007818609997229942,
+      "gap": 0.0,
+      "nodes": 1251
+    },
+    {
+      "n": 15,
+      "k": 4,
+      "algorithm": "Greedy",
+      "objective": 10,
+      "density": 0.6666666666666666,
+      "upper_bound": 15,
+      "status": "FEASIBLE",
+      "seconds": 0.00023115600015444215,
+      "gap": 0.3333333333333333,
+      "nodes": null
+    },
+    {
+      "n": 15,
+      "k": 4,
+      "algorithm": "CP-SAT",
+      "status": "DEPENDENCY_MISSING"
+    },
+    {
+      "n": 15,
+      "k": 5,
+      "algorithm": "Brute Force",
+      "objective": 12,
+      "density": 0.8,
+      "upper_bound": 12,
+      "status": "OPTIMAL",
+      "seconds": 0.004115765999813448,
+      "gap": 0.0,
+      "nodes": 32768
+    },
+    {
+      "n": 15,
+      "k": 5,
+      "algorithm": "Backtracking",
+      "objective": 12,
+      "density": 0.8,
+      "upper_bound": 12,
+      "status": "OPTIMAL",
+      "seconds": 0.00019381000038265483,
+      "gap": 0.0,
+      "nodes": 248
+    },
+    {
+      "n": 15,
+      "k": 5,
+      "algorithm": "Greedy",
+      "objective": 12,
+      "density": 0.8,
+      "upper_bound": 15,
+      "status": "FEASIBLE",
+      "seconds": 0.00028138100014984957,
+      "gap": 0.2,
+      "nodes": null
+    },
+    {
+      "n": 15,
+      "k": 5,
+      "algorithm": "CP-SAT",
+      "status": "DEPENDENCY_MISSING"
+    },
+    {
+      "n": 20,
+      "k": 3,
+      "algorithm": "Brute Force",
+      "objective": 9,
+      "density": 0.45,
+      "upper_bound": 9,
+      "status": "OPTIMAL",
+      "seconds": 0.41270040599965796,
+      "gap": 0.0,
+      "nodes": 1048576
+    },
+    {
+      "n": 20,
+      "k": 3,
+      "algorithm": "Backtracking",
+      "objective": 9,
+      "density": 0.45,
+      "upper_bound": 9,
+      "status": "OPTIMAL",
+      "seconds": 0.007271083999967232,
+      "gap": 0.0,
+      "nodes": 10586
+    },
+    {
+      "n": 20,
+      "k": 3,
+      "algorithm": "Greedy",
+      "objective": 8,
+      "density": 0.4,
+      "upper_bound": 20,
+      "status": "FEASIBLE",
+      "seconds": 0.00035409100019023754,
+      "gap": 0.6,
+      "nodes": null
+    },
+    {
+      "n": 20,
+      "k": 3,
+      "algorithm": "CP-SAT",
+      "status": "DEPENDENCY_MISSING"
+    },
+    {
+      "n": 20,
+      "k": 4,
+      "algorithm": "Brute Force",
+      "objective": 12,
+      "density": 0.6,
+      "upper_bound": 12,
+      "status": "OPTIMAL",
+      "seconds": 0.18786058600016986,
+      "gap": 0.0,
+      "nodes": 1048576
+    },
+    {
+      "n": 20,
+      "k": 4,
+      "algorithm": "Backtracking",
+      "objective": 12,
+      "density": 0.6,
+      "upper_bound": 12,
+      "status": "OPTIMAL",
+      "seconds": 0.009723348000079568,
+      "gap": 0.0,
+      "nodes": 16760
+    },
+    {
+      "n": 20,
+      "k": 4,
+      "algorithm": "Greedy",
+      "objective": 12,
+      "density": 0.6,
+      "upper_bound": 20,
+      "status": "FEASIBLE",
+      "seconds": 0.0005323179998413252,
+      "gap": 0.4,
+      "nodes": null
+    },
+    {
+      "n": 20,
+      "k": 4,
+      "algorithm": "CP-SAT",
+      "status": "DEPENDENCY_MISSING"
+    },
+    {
+      "n": 20,
+      "k": 5,
+      "algorithm": "Brute Force",
+      "objective": 16,
+      "density": 0.8,
+      "upper_bound": 16,
+      "status": "OPTIMAL",
+      "seconds": 0.12397074499995142,
+      "gap": 0.0,
+      "nodes": 1048576
+    },
+    {
+      "n": 20,
+      "k": 5,
+      "algorithm": "Backtracking",
+      "objective": 16,
+      "density": 0.8,
+      "upper_bound": 16,
+      "status": "OPTIMAL",
+      "seconds": 0.0006410599999071565,
+      "gap": 0.0,
+      "nodes": 1007
+    },
+    {
+      "n": 20,
+      "k": 5,
+      "algorithm": "Greedy",
+      "objective": 16,
+      "density": 0.8,
+      "upper_bound": 20,
+      "status": "FEASIBLE",
+      "seconds": 0.00035597299984146957,
+      "gap": 0.2,
+      "nodes": null
+    },
+    {
+      "n": 20,
+      "k": 5,
+      "algorithm": "CP-SAT",
+      "status": "DEPENDENCY_MISSING"
+    },
+    {
+      "n": 30,
+      "k": 3,
+      "algorithm": "Backtracking",
+      "objective": 12,
+      "density": 0.4,
+      "upper_bound": 12,
+      "status": "OPTIMAL",
+      "seconds": 0.23938375900024766,
+      "gap": 0.0,
+      "nodes": 337836
+    },
+    {
+      "n": 30,
+      "k": 3,
+      "algorithm": "Greedy",
+      "objective": 12,
+      "density": 0.4,
+      "upper_bound": 30,
+      "status": "FEASIBLE",
+      "seconds": 0.000650695000331325,
+      "gap": 0.6,
+      "nodes": null
+    },
+    {
+      "n": 30,
+      "k": 3,
+      "algorithm": "CP-SAT",
+      "status": "DEPENDENCY_MISSING"
+    },
+    {
+      "n": 30,
+      "k": 4,
+      "algorithm": "Backtracking",
+      "objective": 18,
+      "density": 0.6,
+      "upper_bound": 18,
+      "status": "OPTIMAL",
+      "seconds": 0.3682614859999376,
+      "gap": 0.0,
+      "nodes": 538088
+    },
+    {
+      "n": 30,
+      "k": 4,
+      "algorithm": "Greedy",
+      "objective": 17,
+      "density": 0.5666666666666667,
+      "upper_bound": 30,
+      "status": "FEASIBLE",
+      "seconds": 0.0007009600003584637,
+      "gap": 0.43333333333333335,
+      "nodes": null
+    },
+    {
+      "n": 30,
+      "k": 4,
+      "algorithm": "CP-SAT",
+      "status": "DEPENDENCY_MISSING"
+    },
+    {
+      "n": 30,
+      "k": 5,
+      "algorithm": "Backtracking",
+      "objective": 21,
+      "density": 0.7,
+      "upper_bound": 21,
+      "status": "OPTIMAL",
+      "seconds": 0.2813889220001329,
+      "gap": 0.0,
+      "nodes": 425109
+    },
+    {
+      "n": 30,
+      "k": 5,
+      "algorithm": "Greedy",
+      "objective": 21,
+      "density": 0.7,
+      "upper_bound": 30,
+      "status": "FEASIBLE",
+      "seconds": 0.00074323299986645,
+      "gap": 0.3,
+      "nodes": null
+    },
+    {
+      "n": 30,
+      "k": 5,
+      "algorithm": "CP-SAT",
+      "status": "DEPENDENCY_MISSING"
+    },
+    {
+      "n": 50,
+      "k": 3,
+      "algorithm": "Backtracking",
+      "objective": 16,
+      "density": 0.32,
+      "upper_bound": 49,
+      "status": "TIME_LIMIT",
+      "seconds": 0.5000584670001444,
+      "gap": 0.673469387755102,
+      "nodes": 469577
+    },
+    {
+      "n": 50,
+      "k": 3,
+      "algorithm": "Greedy",
+      "objective": 16,
+      "density": 0.32,
+      "upper_bound": 50,
+      "status": "FEASIBLE",
+      "seconds": 0.0023158489998422738,
+      "gap": 0.68,
+      "nodes": null
+    },
+    {
+      "n": 50,
+      "k": 3,
+      "algorithm": "CP-SAT",
+      "status": "DEPENDENCY_MISSING"
+    },
+    {
+      "n": 50,
+      "k": 4,
+      "algorithm": "Backtracking",
+      "objective": 24,
+      "density": 0.48,
+      "upper_bound": 49,
+      "status": "TIME_LIMIT",
+      "seconds": 0.5003003290003107,
+      "gap": 0.5102040816326531,
+      "nodes": 465649
+    },
+    {
+      "n": 50,
+      "k": 4,
+      "algorithm": "Greedy",
+      "objective": 24,
+      "density": 0.48,
+      "upper_bound": 50,
+      "status": "FEASIBLE",
+      "seconds": 0.0016396070000155305,
+      "gap": 0.52,
+      "nodes": null
+    },
+    {
+      "n": 50,
+      "k": 4,
+      "algorithm": "CP-SAT",
+      "status": "DEPENDENCY_MISSING"
+    },
+    {
+      "n": 50,
+      "k": 5,
+      "algorithm": "Backtracking",
+      "objective": 32,
+      "density": 0.64,
+      "upper_bound": 49,
+      "status": "TIME_LIMIT",
+      "seconds": 0.500107971000034,
+      "gap": 0.3469387755102041,
+      "nodes": 559957
+    },
+    {
+      "n": 50,
+      "k": 5,
+      "algorithm": "Greedy",
+      "objective": 32,
+      "density": 0.64,
+      "upper_bound": 50,
+      "status": "FEASIBLE",
+      "seconds": 0.0016282399997180619,
+      "gap": 0.36,
+      "nodes": null
+    },
+    {
+      "n": 50,
+      "k": 5,
+      "algorithm": "CP-SAT",
+      "status": "DEPENDENCY_MISSING"
+    }
+  ],
+  "density": [
+    {
+      "n": 27,
+      "mode": "E1",
+      "initial_density": 0.2962962962962963,
+      "final_density": 0.75,
+      "retained": 0.14814814814814814,
+      "gain": 0.4537037037037037,
+      "loss": 1.9095425048844386,
+      "rounds": 2,
+      "evaluations": 59,
+      "seconds": 0.0003077110000049288,
+      "stop_reason": "NO_POSITIVE_CANDIDATE"
+    },
+    {
+      "n": 27,
+      "mode": "E2",
+      "initial_density": 0.2962962962962963,
+      "final_density": 0.8,
+      "retained": 0.18518518518518517,
+      "gain": 0.5037037037037038,
+      "loss": 1.6863989535702288,
+      "rounds": 2,
+      "evaluations": 72,
+      "seconds": 0.00020018999975945917,
+      "stop_reason": "NO_POSITIVE_CANDIDATE"
+    },
+    {
+      "n": 27,
+      "mode": "E3",
+      "initial_density": 0.2962962962962963,
+      "final_density": 1.0,
+      "retained": 0.1111111111111111,
+      "gain": 0.7037037037037037,
+      "loss": 2.1972245773362196,
+      "rounds": 3,
+      "evaluations": 72,
+      "seconds": 0.005101232000015443,
+      "stop_reason": "FULL_DENSITY"
+    },
+    {
+      "n": 27,
+      "mode": "E4",
+      "initial_density": 0.2962962962962963,
+      "final_density": 1.0,
+      "retained": 0.1111111111111111,
+      "gain": 0.7037037037037037,
+      "loss": 2.1972245773362196,
+      "rounds": 3,
+      "evaluations": 72,
+      "seconds": 0.005682714999693417,
+      "stop_reason": "FULL_DENSITY"
+    },
+    {
+      "n": 81,
+      "mode": "E1",
+      "initial_density": 0.19753086419753085,
+      "final_density": 0.6666666666666666,
+      "retained": 0.07407407407407407,
+      "gain": 0.4691358024691358,
+      "loss": 2.6026896854443837,
+      "rounds": 3,
+      "evaluations": 85,
+      "seconds": 0.0001733200001581281,
+      "stop_reason": "NO_POSITIVE_CANDIDATE"
+    },
+    {
+      "n": 81,
+      "mode": "E2",
+      "initial_density": 0.19753086419753085,
+      "final_density": 0.5714285714285714,
+      "retained": 0.1728395061728395,
+      "gain": 0.37389770723104054,
+      "loss": 1.75539182505718,
+      "rounds": 2,
+      "evaluations": 72,
+      "seconds": 0.00018591900015962892,
+      "stop_reason": "NO_POSITIVE_CANDIDATE"
+    },
+    {
+      "n": 81,
+      "mode": "E3",
+      "initial_density": 0.19753086419753085,
+      "final_density": 0.8,
+      "retained": 0.06172839506172839,
+      "gain": 0.6024691358024692,
+      "loss": 2.785011242238338,
+      "rounds": 4,
+      "evaluations": 120,
+      "seconds": 0.011715791999904468,
+      "stop_reason": "NO_POSITIVE_CANDIDATE"
+    },
+    {
+      "n": 81,
+      "mode": "E4",
+      "initial_density": 0.19753086419753085,
+      "final_density": 1.0,
+      "retained": 0.06172839506172839,
+      "gain": 0.8024691358024691,
+      "loss": 2.785011242238338,
+      "rounds": 4,
+      "evaluations": 96,
+      "seconds": 0.015532461000020703,
+      "stop_reason": "FULL_DENSITY"
+    },
+    {
+      "n": 243,
+      "mode": "E1",
+      "initial_density": 0.13168724279835392,
+      "final_density": 0.5384615384615384,
+      "retained": 0.053497942386831275,
+      "gain": 0.4067742956631845,
+      "loss": 2.928112085879012,
+      "rounds": 3,
+      "evaluations": 93,
+      "seconds": 0.0002654780000739265,
+      "stop_reason": "NO_POSITIVE_CANDIDATE"
+    },
+    {
+      "n": 243,
+      "mode": "E2",
+      "initial_density": 0.13168724279835392,
+      "final_density": 0.5384615384615384,
+      "retained": 0.053497942386831275,
+      "gain": 0.4067742956631845,
+      "loss": 2.928112085879012,
+      "rounds": 3,
+      "evaluations": 96,
+      "seconds": 0.00043897799969272455,
+      "stop_reason": "NO_POSITIVE_CANDIDATE"
+    },
+    {
+      "n": 243,
+      "mode": "E3",
+      "initial_density": 0.13168724279835392,
+      "final_density": 0.3902439024390244,
+      "retained": 0.16872427983539096,
+      "gain": 0.2585566596406705,
+      "loss": 1.7794893766362407,
+      "rounds": 2,
+      "evaluations": 72,
+      "seconds": 0.028278326999952696,
+      "stop_reason": "NO_POSITIVE_CANDIDATE"
+    },
+    {
+      "n": 243,
+      "mode": "E4",
+      "initial_density": 0.13168724279835392,
+      "final_density": 0.5384615384615384,
+      "retained": 0.053497942386831275,
+      "gain": 0.4067742956631845,
+      "loss": 2.928112085879012,
+      "rounds": 4,
+      "evaluations": 120,
+      "seconds": 0.044894932999795856,
+      "stop_reason": "NO_POSITIVE_CANDIDATE"
+    }
+  ],
+  "sets": [
+    {
+      "n": 10,
+      "kind": "Full",
+      "size": 10,
+      "density": 1.0,
+      "reciprocal_sum": 2.9289682539682538,
+      "ap_free_3": false
+    },
+    {
+      "n": 10,
+      "kind": "Powers of 2",
+      "size": 4,
+      "density": 0.4,
+      "reciprocal_sum": 1.875,
+      "ap_free_3": true
+    },
+    {
+      "n": 10,
+      "kind": "Ternary",
+      "size": 5,
+      "density": 0.5,
+      "reciprocal_sum": 2.05,
+      "ap_free_3": true
+    },
+    {
+      "n": 10,
+      "kind": "Random prefix",
+      "size": 5,
+      "density": 0.5,
+      "reciprocal_sum": 1.3083333333333333,
+      "ap_free_3": false
+    },
+    {
+      "n": 27,
+      "kind": "Full",
+      "size": 27,
+      "density": 1.0,
+      "reciprocal_sum": 3.8914567532520823,
+      "ap_free_3": false
+    },
+    {
+      "n": 27,
+      "kind": "Powers of 2",
+      "size": 5,
+      "density": 0.18518518518518517,
+      "reciprocal_sum": 1.9375,
+      "ap_free_3": true
+    },
+    {
+      "n": 27,
+      "kind": "Ternary",
+      "size": 8,
+      "density": 0.2962962962962963,
+      "reciprocal_sum": 2.2892607392607394,
+      "ap_free_3": true
+    },
+    {
+      "n": 27,
+      "kind": "Random prefix",
+      "size": 12,
+      "density": 0.4444444444444444,
+      "reciprocal_sum": 1.735121305709541,
+      "ap_free_3": false
+    },
+    {
+      "n": 81,
+      "kind": "Full",
+      "size": 81,
+      "density": 1.0,
+      "reciprocal_sum": 4.977824957957862,
+      "ap_free_3": false
+    },
+    {
+      "n": 81,
+      "kind": "Powers of 2",
+      "size": 7,
+      "density": 0.08641975308641975,
+      "reciprocal_sum": 1.984375,
+      "ap_free_3": true
+    },
+    {
+      "n": 81,
+      "kind": "Ternary",
+      "size": 16,
+      "density": 0.19753086419753085,
+      "reciprocal_sum": 2.525698908514994,
+      "ap_free_3": true
+    },
+    {
+      "n": 81,
+      "kind": "Random prefix",
+      "size": 30,
+      "density": 0.37037037037037035,
+      "reciprocal_sum": 2.082450894263036,
+      "ap_free_3": false
+    },
+    {
+      "n": 243,
+      "kind": "Full",
+      "size": 243,
+      "density": 1.0,
+      "reciprocal_sum": 6.072333310155878,
+      "ap_free_3": false
+    },
+    {
+      "n": 243,
+      "kind": "Powers of 2",
+      "size": 8,
+      "density": 0.03292181069958848,
+      "reciprocal_sum": 1.9921875,
+      "ap_free_3": true
+    },
+    {
+      "n": 243,
+      "kind": "Ternary",
+      "size": 32,
+      "density": 0.13168724279835392,
+      "reciprocal_sum": 2.685740497669938,
+      "ap_free_3": true
+    },
+    {
+      "n": 243,
+      "kind": "Random prefix",
+      "size": 83,
+      "density": 0.34156378600823045,
+      "reciprocal_sum": 2.442276327630071,
+      "ap_free_3": false
+    },
+    {
+      "n": 729,
+      "kind": "Full",
+      "size": 729,
+      "density": 1.0,
+      "reciprocal_sum": 7.169575111160094,
+      "ap_free_3": false
+    },
+    {
+      "n": 729,
+      "kind": "Powers of 2",
+      "size": 10,
+      "density": 0.013717421124828532,
+      "reciprocal_sum": 1.998046875,
+      "ap_free_3": true
+    },
+    {
+      "n": 729,
+      "kind": "Ternary",
+      "size": 64,
+      "density": 0.0877914951989026,
+      "reciprocal_sum": 2.7929824396358063,
+      "ap_free_3": true
+    },
+    {
+      "n": 729,
+      "kind": "Random prefix",
+      "size": 234,
+      "density": 0.32098765432098764,
+      "reciprocal_sum": 2.785035281372929,
+      "ap_free_3": false
+    },
+    {
+      "n": 2187,
+      "kind": "Full",
+      "size": 2187,
+      "density": 1.0,
+      "reciprocal_sum": 8.267730291840785,
+      "ap_free_3": false
+    },
+    {
+      "n": 2187,
+      "kind": "Powers of 2",
+      "size": 12,
+      "density": 0.0054869684499314125,
+      "reciprocal_sum": 1.99951171875,
+      "ap_free_3": true
+    },
+    {
+      "n": 2187,
+      "kind": "Ternary",
+      "size": 128,
+      "density": 0.05852766346593507,
+      "reciprocal_sum": 2.864599548608033,
+      "ap_free_3": true
+    },
+    {
+      "n": 2187,
+      "kind": "Random prefix",
+      "size": 632,
+      "density": 0.2889803383630544,
+      "reciprocal_sum": 3.079485458831721,
+      "ap_free_3": false
+    }
+  ]
+}
