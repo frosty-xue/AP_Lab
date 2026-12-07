@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "date": "2026-12-07T02:46:43.295289+00:00",
-    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
-    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "date": "2026-12-07T03:03:59.478371+00:00",
+    "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
     "seed": 42,
     "solver_time_limit_seconds": 0.5,
     "density_budget": 120,
@@ -17,7 +17,7 @@
       "density": 0.5,
       "upper_bound": 5,
       "status": "OPTIMAL",
-      "seconds": 0.00026929299974653986,
+      "seconds": 0.00027430010959506035,
       "gap": 0.0,
       "nodes": 1024
     },
@@ -29,7 +29,7 @@
       "density": 0.5,
       "upper_bound": 5,
       "status": "OPTIMAL",
-      "seconds": 0.00012775100003636908,
+      "seconds": 0.000134199857711792,
       "gap": 0.0,
       "nodes": 223
     },
@@ -41,7 +41,7 @@
       "density": 0.5,
       "upper_bound": 10,
       "status": "FEASIBLE",
-      "seconds": 0.00016893300016818102,
+      "seconds": 0.00016150018200278282,
       "gap": 0.5,
       "nodes": null
     },
@@ -49,7 +49,13 @@
       "n": 10,
       "k": 3,
       "algorithm": "CP-SAT",
-      "status": "DEPENDENCY_MISSING"
+      "objective": 5,
+      "density": 0.5,
+      "upper_bound": 5,
+      "status": "OPTIMAL",
+      "seconds": 0.0038429000414907932,
+      "gap": 0.0,
+      "nodes": 66
     },
     {
       "n": 10,
@@ -59,7 +65,7 @@
       "density": 0.8,
       "upper_bound": 8,
       "status": "OPTIMAL",
-      "seconds": 0.00017152700002043275,
+      "seconds": 0.00014649983495473862,
       "gap": 0.0,
       "nodes": 1024
     },
@@ -71,7 +77,7 @@
       "density": 0.8,
       "upper_bound": 8,
       "status": "OPTIMAL",
-      "seconds": 3.565399993021856e-05,
+      "seconds": 4.169996827840805e-05,
       "gap": 0.0,
       "nodes": 40
     },
@@ -83,7 +89,7 @@
       "density": 0.8,
       "upper_bound": 10,
       "status": "FEASIBLE",
-      "seconds": 0.00014357500003825407,
+      "seconds": 0.00016030017286539078,
       "gap": 0.2,
       "nodes": null
     },
@@ -91,7 +97,13 @@
       "n": 10,
       "k": 4,
       "algorithm": "CP-SAT",
-      "status": "DEPENDENCY_MISSING"
+      "objective": 8,
+      "density": 0.8,
+      "upper_bound": 8,
+      "status": "OPTIMAL",
+      "seconds": 0.0012667998671531677,
+      "gap": 0.0,
+      "nodes": 0
     },
     {
       "n": 10,
@@ -101,7 +113,7 @@
       "density": 0.8,
       "upper_bound": 8,
       "status": "OPTIMAL",
-      "seconds": 0.00013068599992038799,
+      "seconds": 0.00012300023809075356,
       "gap": 0.0,
       "nodes": 1024
     },
@@ -113,7 +125,7 @@
       "density": 0.8,
       "upper_bound": 8,
       "status": "OPTIMAL",
-      "seconds": 3.593400015233783e-05,
+      "seconds": 4.220008850097656e-05,
       "gap": 0.0,
       "nodes": 55
     },
@@ -125,7 +137,7 @@
       "density": 0.8,
       "upper_bound": 10,
       "status": "FEASIBLE",
-      "seconds": 0.00013302999968800577,
+      "seconds": 0.00014459993690252304,
       "gap": 0.2,
       "nodes": null
     },
@@ -133,7 +145,13 @@
       "n": 10,
       "k": 5,
       "algorithm": "CP-SAT",
-      "status": "DEPENDENCY_MISSING"
+      "objective": 8,
+      "density": 0.8,
+      "upper_bound": 8,
+      "status": "OPTIMAL",
+      "seconds": 0.0011346000246703625,
+      "gap": 0.0,
+      "nodes": 0
     },
     {
       "n": 15,
@@ -143,7 +161,7 @@
       "density": 0.5333333333333333,
       "upper_bound": 8,
       "status": "OPTIMAL",
-      "seconds": 0.006593209000129718,
+      "seconds": 0.0063402000814676285,
       "gap": 0.0,
       "nodes": 32768
     },
@@ -155,7 +173,7 @@
       "density": 0.5333333333333333,
       "upper_bound": 8,
       "status": "OPTIMAL",
-      "seconds": 0.0005933589995947841,
+      "seconds": 0.0005280002951622009,
       "gap": 0.0,
       "nodes": 897
     },
@@ -167,7 +185,7 @@
       "density": 0.5333333333333333,
       "upper_bound": 15,
       "status": "FEASIBLE",
-      "seconds": 0.0002602499998829444,
+      "seconds": 0.00025010015815496445,
       "gap": 0.4666666666666667,
       "nodes": null
     },
@@ -175,7 +193,13 @@
       "n": 15,
       "k": 3,
       "algorithm": "CP-SAT",
-      "status": "DEPENDENCY_MISSING"
+      "objective": 8,
+      "density": 0.5333333333333333,
+      "upper_bound": 8,
+      "status": "OPTIMAL",
+      "seconds": 0.0035990001633763313,
+      "gap": 0.0,
+      "nodes": 359
     },
     {
       "n": 15,
@@ -185,7 +209,7 @@
       "density": 0.6666666666666666,
       "upper_bound": 10,
       "status": "OPTIMAL",
-      "seconds": 0.005075864999980695,
+      "seconds": 0.004414600320160389,
       "gap": 0.0,
       "nodes": 32768
     },
@@ -197,7 +221,7 @@
       "density": 0.6666666666666666,
       "upper_bound": 10,
       "status": "OPTIMAL",
-      "seconds": 0.0007818609997229942,
+      "seconds": 0.0006540999747812748,
       "gap": 0.0,
       "nodes": 1251
     },
@@ -209,7 +233,7 @@
       "density": 0.6666666666666666,
       "upper_bound": 15,
       "status": "FEASIBLE",
-      "seconds": 0.00023115600015444215,
+      "seconds": 0.00023949984461069107,
       "gap": 0.3333333333333333,
       "nodes": null
     },
@@ -217,7 +241,13 @@
       "n": 15,
       "k": 4,
       "algorithm": "CP-SAT",
-      "status": "DEPENDENCY_MISSING"
+      "objective": 10,
+      "density": 0.6666666666666666,
+      "upper_bound": 10,
+      "status": "OPTIMAL",
+      "seconds": 0.002350499853491783,
+      "gap": 0.0,
+      "nodes": 376
     },
     {
       "n": 15,
@@ -227,7 +257,7 @@
       "density": 0.8,
       "upper_bound": 12,
       "status": "OPTIMAL",
-      "seconds": 0.004115765999813448,
+      "seconds": 0.0030268998816609383,
       "gap": 0.0,
       "nodes": 32768
     },
@@ -239,7 +269,7 @@
       "density": 0.8,
       "upper_bound": 12,
       "status": "OPTIMAL",
-      "seconds": 0.00019381000038265483,
+      "seconds": 0.00014289980754256248,
       "gap": 0.0,
       "nodes": 248
     },
@@ -251,7 +281,7 @@
       "density": 0.8,
       "upper_bound": 15,
       "status": "FEASIBLE",
-      "seconds": 0.00028138100014984957,
+      "seconds": 0.00023590028285980225,
       "gap": 0.2,
       "nodes": null
     },
@@ -259,7 +289,13 @@
       "n": 15,
       "k": 5,
       "algorithm": "CP-SAT",
-      "status": "DEPENDENCY_MISSING"
+      "objective": 12,
+      "density": 0.8,
+      "upper_bound": 12,
+      "status": "OPTIMAL",
+      "seconds": 0.001736499834805727,
+      "gap": 0.0,
+      "nodes": 275
     },
     {
       "n": 20,
@@ -269,7 +305,7 @@
       "density": 0.45,
       "upper_bound": 9,
       "status": "OPTIMAL",
-      "seconds": 0.41270040599965796,
+      "seconds": 0.4165786001831293,
       "gap": 0.0,
       "nodes": 1048576
     },
@@ -281,7 +317,7 @@
       "density": 0.45,
       "upper_bound": 9,
       "status": "OPTIMAL",
-      "seconds": 0.007271083999967232,
+      "seconds": 0.006526099983602762,
       "gap": 0.0,
       "nodes": 10586
     },
@@ -293,7 +329,7 @@
       "density": 0.4,
       "upper_bound": 20,
       "status": "FEASIBLE",
-      "seconds": 0.00035409100019023754,
+      "seconds": 0.00036899978294968605,
       "gap": 0.6,
       "nodes": null
     },
@@ -301,7 +337,13 @@
       "n": 20,
       "k": 3,
       "algorithm": "CP-SAT",
-      "status": "DEPENDENCY_MISSING"
+      "objective": 9,
+      "density": 0.45,
+      "upper_bound": 9,
+      "status": "OPTIMAL",
+      "seconds": 0.006510100327432156,
+      "gap": 0.0,
+      "nodes": 1567
     },
     {
       "n": 20,
@@ -311,7 +353,7 @@
       "density": 0.6,
       "upper_bound": 12,
       "status": "OPTIMAL",
-      "seconds": 0.18786058600016986,
+      "seconds": 0.1673893998377025,
       "gap": 0.0,
       "nodes": 1048576
     },
@@ -323,7 +365,7 @@
       "density": 0.6,
       "upper_bound": 12,
       "status": "OPTIMAL",
-      "seconds": 0.009723348000079568,
+      "seconds": 0.009331700392067432,
       "gap": 0.0,
       "nodes": 16760
     },
@@ -335,7 +377,7 @@
       "density": 0.6,
       "upper_bound": 20,
       "status": "FEASIBLE",
-      "seconds": 0.0005323179998413252,
+      "seconds": 0.00035399990156292915,
       "gap": 0.4,
       "nodes": null
     },
@@ -343,7 +385,13 @@
       "n": 20,
       "k": 4,
       "algorithm": "CP-SAT",
-      "status": "DEPENDENCY_MISSING"
+      "objective": 12,
+      "density": 0.6,
+      "upper_bound": 12,
+      "status": "OPTIMAL",
+      "seconds": 0.009960699826478958,
+      "gap": 0.0,
+      "nodes": 4354
     },
     {
       "n": 20,
@@ -353,7 +401,7 @@
       "density": 0.8,
       "upper_bound": 16,
       "status": "OPTIMAL",
-      "seconds": 0.12397074499995142,
+      "seconds": 0.09514239989221096,
       "gap": 0.0,
       "nodes": 1048576
     },
@@ -365,7 +413,7 @@
       "density": 0.8,
       "upper_bound": 16,
       "status": "OPTIMAL",
-      "seconds": 0.0006410599999071565,
+      "seconds": 0.0005724998190999031,
       "gap": 0.0,
       "nodes": 1007
     },
@@ -377,7 +425,7 @@
       "density": 0.8,
       "upper_bound": 20,
       "status": "FEASIBLE",
-      "seconds": 0.00035597299984146957,
+      "seconds": 0.00034240027889609337,
       "gap": 0.2,
       "nodes": null
     },
@@ -385,7 +433,13 @@
       "n": 20,
       "k": 5,
       "algorithm": "CP-SAT",
-      "status": "DEPENDENCY_MISSING"
+      "objective": 16,
+      "density": 0.8,
+      "upper_bound": 16,
+      "status": "OPTIMAL",
+      "seconds": 0.002970899920910597,
+      "gap": 0.0,
+      "nodes": 552
     },
     {
       "n": 30,
@@ -395,7 +449,7 @@
       "density": 0.4,
       "upper_bound": 12,
       "status": "OPTIMAL",
-      "seconds": 0.23938375900024766,
+      "seconds": 0.25331859989091754,
       "gap": 0.0,
       "nodes": 337836
     },
@@ -407,7 +461,7 @@
       "density": 0.4,
       "upper_bound": 30,
       "status": "FEASIBLE",
-      "seconds": 0.000650695000331325,
+      "seconds": 0.0006544999778270721,
       "gap": 0.6,
       "nodes": null
     },
@@ -415,7 +469,13 @@
       "n": 30,
       "k": 3,
       "algorithm": "CP-SAT",
-      "status": "DEPENDENCY_MISSING"
+      "objective": 12,
+      "density": 0.4,
+      "upper_bound": 12,
+      "status": "OPTIMAL",
+      "seconds": 0.13878059992566705,
+      "gap": 0.0,
+      "nodes": 47072
     },
     {
       "n": 30,
@@ -425,7 +485,7 @@
       "density": 0.6,
       "upper_bound": 18,
       "status": "OPTIMAL",
-      "seconds": 0.3682614859999376,
+      "seconds": 0.38443899992853403,
       "gap": 0.0,
       "nodes": 538088
     },
@@ -437,7 +497,7 @@
       "density": 0.5666666666666667,
       "upper_bound": 30,
       "status": "FEASIBLE",
-      "seconds": 0.0007009600003584637,
+      "seconds": 0.0006614997982978821,
       "gap": 0.43333333333333335,
       "nodes": null
     },
@@ -445,7 +505,13 @@
       "n": 30,
       "k": 4,
       "algorithm": "CP-SAT",
-      "status": "DEPENDENCY_MISSING"
+      "objective": 18,
+      "density": 0.6,
+      "upper_bound": 18,
+      "status": "OPTIMAL",
+      "seconds": 0.23654089961200953,
+      "gap": 0.0,
+      "nodes": 68191
     },
     {
       "n": 30,
@@ -455,7 +521,7 @@
       "density": 0.7,
       "upper_bound": 21,
       "status": "OPTIMAL",
-      "seconds": 0.2813889220001329,
+      "seconds": 0.29447680013254285,
       "gap": 0.0,
       "nodes": 425109
     },
@@ -467,7 +533,7 @@
       "density": 0.7,
       "upper_bound": 30,
       "status": "FEASIBLE",
-      "seconds": 0.00074323299986645,
+      "seconds": 0.0006881002336740494,
       "gap": 0.3,
       "nodes": null
     },
@@ -475,7 +541,13 @@
       "n": 30,
       "k": 5,
       "algorithm": "CP-SAT",
-      "status": "DEPENDENCY_MISSING"
+      "objective": 21,
+      "density": 0.7,
+      "upper_bound": 21,
+      "status": "OPTIMAL",
+      "seconds": 0.20527439983561635,
+      "gap": 0.0,
+      "nodes": 58891
     },
     {
       "n": 50,
@@ -485,9 +557,9 @@
       "density": 0.32,
       "upper_bound": 49,
       "status": "TIME_LIMIT",
-      "seconds": 0.5000584670001444,
+      "seconds": 0.5000348999164999,
       "gap": 0.673469387755102,
-      "nodes": 469577
+      "nodes": 468268
     },
     {
       "n": 50,
@@ -497,7 +569,7 @@
       "density": 0.32,
       "upper_bound": 50,
       "status": "FEASIBLE",
-      "seconds": 0.0023158489998422738,
+      "seconds": 0.0016757999546825886,
       "gap": 0.68,
       "nodes": null
     },
@@ -505,7 +577,13 @@
       "n": 50,
       "k": 3,
       "algorithm": "CP-SAT",
-      "status": "DEPENDENCY_MISSING"
+      "objective": 16,
+      "density": 0.32,
+      "upper_bound": 50,
+      "status": "FEASIBLE",
+      "seconds": 0.48618629993870854,
+      "gap": 0.68,
+      "nodes": 109209
     },
     {
       "n": 50,
@@ -515,9 +593,9 @@
       "density": 0.48,
       "upper_bound": 49,
       "status": "TIME_LIMIT",
-      "seconds": 0.5003003290003107,
+      "seconds": 0.5000555999577045,
       "gap": 0.5102040816326531,
-      "nodes": 465649
+      "nodes": 454872
     },
     {
       "n": 50,
@@ -527,7 +605,7 @@
       "density": 0.48,
       "upper_bound": 50,
       "status": "FEASIBLE",
-      "seconds": 0.0016396070000155305,
+      "seconds": 0.0017222999595105648,
       "gap": 0.52,
       "nodes": null
     },
@@ -535,7 +613,13 @@
       "n": 50,
       "k": 4,
       "algorithm": "CP-SAT",
-      "status": "DEPENDENCY_MISSING"
+      "objective": 25,
+      "density": 0.5,
+      "upper_bound": 50,
+      "status": "FEASIBLE",
+      "seconds": 0.5008203997276723,
+      "gap": 0.5,
+      "nodes": 69600
     },
     {
       "n": 50,
@@ -545,9 +629,9 @@
       "density": 0.64,
       "upper_bound": 49,
       "status": "TIME_LIMIT",
-      "seconds": 0.500107971000034,
+      "seconds": 0.5000693998299539,
       "gap": 0.3469387755102041,
-      "nodes": 559957
+      "nodes": 551023
     },
     {
       "n": 50,
@@ -557,7 +641,7 @@
       "density": 0.64,
       "upper_bound": 50,
       "status": "FEASIBLE",
-      "seconds": 0.0016282399997180619,
+      "seconds": 0.0018007997423410416,
       "gap": 0.36,
       "nodes": null
     },
@@ -565,7 +649,13 @@
       "n": 50,
       "k": 5,
       "algorithm": "CP-SAT",
-      "status": "DEPENDENCY_MISSING"
+      "objective": 33,
+      "density": 0.66,
+      "upper_bound": 50,
+      "status": "FEASIBLE",
+      "seconds": 0.5014000004157424,
+      "gap": 0.34,
+      "nodes": 83324
     }
   ],
   "density": [
@@ -579,7 +669,7 @@
       "loss": 1.9095425048844386,
       "rounds": 2,
       "evaluations": 59,
-      "seconds": 0.0003077110000049288,
+      "seconds": 0.00017909985035657883,
       "stop_reason": "NO_POSITIVE_CANDIDATE"
     },
     {
@@ -592,7 +682,7 @@
       "loss": 1.6863989535702288,
       "rounds": 2,
       "evaluations": 72,
-      "seconds": 0.00020018999975945917,
+      "seconds": 0.00013219984248280525,
       "stop_reason": "NO_POSITIVE_CANDIDATE"
     },
     {
@@ -605,7 +695,7 @@
       "loss": 2.1972245773362196,
       "rounds": 3,
       "evaluations": 72,
-      "seconds": 0.005101232000015443,
+      "seconds": 0.0040572998113930225,
       "stop_reason": "FULL_DENSITY"
     },
     {
@@ -618,7 +708,7 @@
       "loss": 2.1972245773362196,
       "rounds": 3,
       "evaluations": 72,
-      "seconds": 0.005682714999693417,
+      "seconds": 0.005235600285232067,
       "stop_reason": "FULL_DENSITY"
     },
     {
@@ -631,7 +721,7 @@
       "loss": 2.6026896854443837,
       "rounds": 3,
       "evaluations": 85,
-      "seconds": 0.0001733200001581281,
+      "seconds": 0.00015569990500807762,
       "stop_reason": "NO_POSITIVE_CANDIDATE"
     },
     {
@@ -644,7 +734,7 @@
       "loss": 1.75539182505718,
       "rounds": 2,
       "evaluations": 72,
-      "seconds": 0.00018591900015962892,
+      "seconds": 0.0001781000755727291,
       "stop_reason": "NO_POSITIVE_CANDIDATE"
     },
     {
@@ -657,7 +747,7 @@
       "loss": 2.785011242238338,
       "rounds": 4,
       "evaluations": 120,
-      "seconds": 0.011715791999904468,
+      "seconds": 0.011009200010448694,
       "stop_reason": "NO_POSITIVE_CANDIDATE"
     },
     {
@@ -670,7 +760,7 @@
       "loss": 2.785011242238338,
       "rounds": 4,
       "evaluations": 96,
-      "seconds": 0.015532461000020703,
+      "seconds": 0.014811399858444929,
       "stop_reason": "FULL_DENSITY"
     },
     {
@@ -683,7 +773,7 @@
       "loss": 2.928112085879012,
       "rounds": 3,
       "evaluations": 93,
-      "seconds": 0.0002654780000739265,
+      "seconds": 0.00020499993115663528,
       "stop_reason": "NO_POSITIVE_CANDIDATE"
     },
     {
@@ -696,7 +786,7 @@
       "loss": 2.928112085879012,
       "rounds": 3,
       "evaluations": 96,
-      "seconds": 0.00043897799969272455,
+      "seconds": 0.00036589987576007843,
       "stop_reason": "NO_POSITIVE_CANDIDATE"
     },
     {
@@ -709,7 +799,7 @@
       "loss": 1.7794893766362407,
       "rounds": 2,
       "evaluations": 72,
-      "seconds": 0.028278326999952696,
+      "seconds": 0.028200499713420868,
       "stop_reason": "NO_POSITIVE_CANDIDATE"
     },
     {
@@ -722,7 +812,7 @@
       "loss": 2.928112085879012,
       "rounds": 4,
       "evaluations": 120,
-      "seconds": 0.044894932999795856,
+      "seconds": 0.04310400038957596,
       "stop_reason": "NO_POSITIVE_CANDIDATE"
     }
   ],
